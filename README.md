@@ -103,6 +103,10 @@
 
 | 房间选择与快速开始 | 炮台养成与锻造 |
 |---|---|
+
+<img width="1467" height="801" alt="4444" src="https://github.com/user-attachments/assets/c7e5a3ea-4c04-4473-a1e0-bd68a4597deb" />
+<img width="1464" height="822" alt="111" src="https://github.com/user-attachments/assets/bb741727-bbaa-4986-8087-e6158b5a9e54" />
+
 | ![捕鱼游戏房间选择与快速开始界面](docs/assets/seo/fishing-game-source-code-01.jpg) | ![捕鱼游戏养成与锻造界面](docs/assets/seo/fishing-game-source-code-02.jpg) |
 
 ![捕鱼游戏战斗场景、鱼群、炮台与命中特效](docs/assets/seo/fishing-game-source-code-03.jpg)
